@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SAP MM Procure-to-Pay (P2P) Full Purchasing Cycle - End-to-End Project Report and Interactive Simulation">
+    <title>SAP MM – Procure-to-Pay (P2P) Cycle | Project Report</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <rect width="40" height="40" rx="10" fill="url(#logoGrad)" />
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40">
+                                <stop stop-color="#6366f1" />
+                                <stop offset="1" stop-color="#8b5cf6" />
+                            </linearGradient>
+                        </defs>
+                        <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="white"
+                            font-size="16" font-weight="700" font-family="Inter">P2P</text>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">SAP MM</span>
+                    <span class="logo-subtitle">Procure-to-Pay</span>
+                </div>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-item active" data-page="dashboard">
+                <span class="nav-icon">📊</span>
+                <span class="nav-label">Dashboard</span>
+            </a>
+            <div class="nav-section-title">P2P Cycle</div>
+            <a href="#pr" class="nav-item" data-page="pr">
+                <span class="nav-icon">📋</span>
+                <span class="nav-label">Purchase Requisition</span>
+                <span class="nav-badge">ME51N</span>
+            </a>
+            <a href="#rfq" class="nav-item" data-page="rfq">
+                <span class="nav-icon">📨</span>
+                <span class="nav-label">Request for Quotation</span>
+                <span class="nav-badge">ME41</span>
+            </a>
+            <a href="#po" class="nav-item" data-page="po">
+                <span class="nav-icon">📄</span>
+                <span class="nav-label">Purchase Order</span>
+                <span class="nav-badge">ME21N</span>
+            </a>
+            <a href="#gr" class="nav-item" data-page="gr">
+                <span class="nav-icon">📦</span>
+                <span class="nav-label">Goods Receipt</span>
+                <span class="nav-badge">MIGO</span>
+            </a>
+            <a href="#invoice" class="nav-item" data-page="invoice">
+                <span class="nav-icon">🧾</span>
+                <span class="nav-label">Invoice Verification</span>
+                <span class="nav-badge">MIRO</span>
+            </a>
+            <a href="#payment" class="nav-item" data-page="payment">
+                <span class="nav-icon">💳</span>
+                <span class="nav-label">Payment Processing</span>
+                <span class="nav-badge">F110</span>
+            </a>
+            <div class="nav-section-title">Documentation</div>
+            <a href="#report" class="nav-item" data-page="report">
+                <span class="nav-icon">📘</span>
+                <span class="nav-label">Project Report</span>
+            </a>
+            <a href="#abap" class="nav-item" data-page="abap">
+                <span class="nav-icon">💻</span>
+                <span class="nav-label">ABAP Programs</span>
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-footer-text">SAP MM P2P Project © 2026</div>
+        </div>
+    </aside>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+    </button>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="mainContent">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <h1 id="pageTitle" class="page-title">Dashboard</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="current-step-indicator" id="currentStepIndicator">
+                    <span class="step-label">Current Stage:</span>
+                    <span class="step-value" id="currentStepValue">Ready</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Container (all views render here) -->
+        <div class="page-container" id="pageContainer">
+            <!-- Content injected by JS modules -->
+        </div>
+    </main>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/pr.js"></script>
+    <script src="js/rfq.js"></script>
+    <script src="js/po.js"></script>
+    <script src="js/gr.js"></script>
+    <script src="js/invoice.js"></script>
+    <script src="js/payment.js"></script>
+    <script src="js/report.js"></script>
+    <script src="js/abap.js"></script>
+</body>
+
+</html>
