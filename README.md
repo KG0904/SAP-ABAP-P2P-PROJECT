@@ -20,6 +20,12 @@ The Procure-to-Pay cycle covers the entire purchasing workflow in SAP:
 | 6. Payment Processing | `F110` | Releasing payment to vendor |
 
 ---
+<img width="1910" height="817" alt="image" src="https://github.com/user-attachments/assets/206d6414-fb85-437f-8173-cf2d155f35b1" />
+<img width="1919" height="816" alt="image" src="https://github.com/user-attachments/assets/257bf648-692d-4267-a2b1-fe3294901988" />
+<img width="1919" height="814" alt="image" src="https://github.com/user-attachments/assets/eb713e5d-4d5e-44e2-aa34-e52248e83c72" />
+
+
+
 
 ## 🚀 How to Run
 
